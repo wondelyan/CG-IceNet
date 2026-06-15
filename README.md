@@ -5,7 +5,7 @@ Code for **"A Parameter-Efficient Multi-Source Fusion Framework with CrossGateLo
 
 ### Model Structure
 
-![image](https://github.com/wondelyan/VFM-ISRefiner/blob/main/image/CG-IceNet.jpg)
+![image](https://github.com/wondelyan/CG-IceNet/blob/main/image/CG-IceNet.jpg)
 
 
 ### Requirements
