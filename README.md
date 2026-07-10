@@ -1,7 +1,7 @@
 # CG-IceNet
-Deliang Wang
+Deliang Wang, Pengliu, Yongchuan Cui, Xiaoping Du and Yubao Qiu
 
-Code for **"A Parameter-Efficient Multi-Source Fusion Framework with CrossGateLoRA for Sea Ice Segmentation"**
+Code for **"Physical Prior-Guided Low-Rank Adaptation with Frozen Vision Transformer for Multi-Source Sea Ice Segmentation and a Benchmark Dataset"**
 
 ### Model Structure
 
@@ -28,10 +28,10 @@ Download repository:
 ```
 Download weights:
 
-CG-IceNet model [Baidu Netdisk]( https://pan.baidu.com/s/1p1EYOH7Uhkp0ioLHpXbraA?pwd=nfcm)
+CG-IceNet model [Baidu Netdisk]( https://pan.baidu.com/s/15v2bSrcYnFmNwbBLtjjtEg?pwd=gmft)
 
 ### Datasets
-The datasets are available in [Baidu Netdisk](https://pan.baidu.com/s/1sCdZ1n0cmq6178MxAHvEdg?pwd=m7s9)
+The datasets are available in [Baidu Netdisk](https://pan.baidu.com/s/1R5qRfX_v4CUMITsN1O6fJQ?pwd=jt3h)
 
 ### Evaluation
 For evaluation, please download the datasets and models first.
