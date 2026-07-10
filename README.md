@@ -28,7 +28,7 @@ Download repository:
 ```
 Download weights:
 
-CG-IceNet model [Baidu Netdisk]( https://pan.baidu.com/s/15v2bSrcYnFmNwbBLtjjtEg?pwd=gmft)
+CG-IceNet model [Baidu Netdisk](https://pan.baidu.com/s/14VgTaWhxCIZ25nBD6cE-Gg?pwd=655t)
 
 ### Datasets
 The datasets are available in [Baidu Netdisk](https://pan.baidu.com/s/1R5qRfX_v4CUMITsN1O6fJQ?pwd=jt3h)
